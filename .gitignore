@@ -1,2 +1,5 @@
 # nix-build/nix build symlinks
 result
+result-*
+# direnv / nix-direnv cache
+.direnv/
