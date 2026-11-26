@@ -33,6 +33,7 @@ jobs:
     uses: ./.github/workflows/nix.yml
     with:
       command: nix run nixpkgs#alejandra -- -c .
+    secrets: inherit
 
   check:
     needs: detect
@@ -40,6 +41,7 @@ jobs:
     uses: ./.github/workflows/nix.yml
     with:
       command: NIXPKGS_ALLOW_INSECURE=1 nix flake check --impure
+    secrets: inherit
 
   build:
     needs: [detect, fmt]
