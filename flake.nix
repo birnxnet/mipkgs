@@ -44,11 +44,4 @@
       };
     });
   };
-
-  nixConfig = {
-    extra-substituters = ["https://linuxmobile.cachix.org"];
-    extra-trusted-public-keys = [
-      "linuxmobile.cachix.org-1:2K7KEjzbd3U+qMQRte/DGqttosw8EGgGVvu8vKu8D6A="
-    ];
-  };
 }
