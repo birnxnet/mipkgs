@@ -2,6 +2,9 @@ name: Build
 
 on:
   workflow_call:
+    secrets:
+      CACHIX_AUTH_TOKEN:
+        required: false
   workflow_dispatch:
 
 jobs:
@@ -70,3 +73,4 @@ jobs:
     uses: ./.github/workflows/nix.yml
     with:
       command: nix build -L .#${{ matrix.package }} --accept-flake-config
+    secrets: inherit

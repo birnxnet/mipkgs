@@ -44,4 +44,11 @@
       };
     });
   };
+
+  nixConfig = {
+    extra-substituters = ["https://mipkgs.cachix.org"];
+    extra-trusted-public-keys = [
+      "mipkgs.cachix.org-1:YEZwMLRAki3GxXMbkwkRj+Pcgvoh5wuLQ4OTJlqEK3Q="
+    ];
+  };
 }

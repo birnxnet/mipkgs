@@ -40,6 +40,32 @@ Use the provided development shell:
 nix develop github:birnxnet/mipkgs
 ```
 
+### Binary Cache
+
+CI builds every package and pushes it to the **private** cache `mipkgs.cachix.org`.
+Several packages are unfree (1Password, Todoist), so the cache is not public.
+Reading from it requires a Cachix read token.
+
+The flake advertises the cache via `nixConfig`. Machines without a token simply
+fall back to building locally.
+
+To use it on an authorized machine:
+
+```bash
+cachix authtoken <read-token>
+cachix use mipkgs   # writes substituter, public key and netrc credentials
+```
+
+Or in a NixOS config (keep the netrc file out of the store, e.g. via sops/agenix):
+
+```nix
+nix.settings = {
+  extra-substituters = ["https://mipkgs.cachix.org"];
+  extra-trusted-public-keys = ["mipkgs.cachix.org-1:YEZwMLRAki3GxXMbkwkRj+Pcgvoh5wuLQ4OTJlqEK3Q="];
+  netrc-file = "/run/secrets/nix-netrc"; # machine mipkgs.cachix.org password <read-token>
+};
+```
+
 ## Supported Systems
 
 - x86_64-linux
