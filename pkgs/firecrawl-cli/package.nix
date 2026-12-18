@@ -12,7 +12,7 @@
 # Adapted from nixpkgs (pkgs/by-name/fi/firecrawl-cli), tracking upstream releases.
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "firecrawl-cli";
-  version = "1.30.0";
+  version = "1.31.0";
 
   outputs = [
     "out"
@@ -23,14 +23,14 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     owner = "firecrawl";
     repo = "cli";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-WIICx/oyhRD76kI6uUiSIwpVs1YH6HBPMGWuVcxVr54=";
+    hash = "sha256-LMSHV2DYzJ2YWAsl/DVLJi9WDzjU1NtqmEbgWBEjzT0=";
   };
 
   pnpmDeps = fetchPnpmDeps {
     inherit (finalAttrs) pname version src;
     pnpm = pnpm_10;
     fetcherVersion = 4;
-    hash = "sha256-Sh4KRAB4UhEZzj4nMJ9kUMd/gmNV0rMgtcsbgKkPzCw=";
+    hash = "sha256-qMOQqSD7W9jgJl3xg+W1G9qJlB23fsqsn7u5OniLDZI=";
   };
 
   nativeBuildInputs = [
