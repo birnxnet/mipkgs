@@ -5,6 +5,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **_1password-cli** / **_1password-cli-beta** - 1Password command-line tool
 - **_1password-gui** / **_1password-gui-beta** - 1Password desktop app
 - **firecrawl-cli** - CLI and Agent Skill for Firecrawl: scrape, search, and browse from the terminal
+- **hypermouse** - Custom mouse buttons per program (Linux only; needs its udev rules and `uinput`, see `pkgs/hypermouse/package.nix`)
 - **kitty** - Fast, feature-rich, GPU based terminal emulator
 - **todoist-electron** - Todoist desktop app
 
