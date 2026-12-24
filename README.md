@@ -12,6 +12,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **kitty** - Fast, feature-rich, GPU based terminal emulator
 - **lazyrsync** - TUI for rsync with profiles, dry-run preview and live progress
 - **mandible** - TUI manual for any command-line tool: browse its commands, subcommands and flags as a tree
+- **mddog** - Markdown viewer with big headings, diagrams, math and images (`mdd`; images need a terminal with graphics support)
 - **network-doctor** - TUI that diagnoses network problems in plain English (`netdoc`), plus a network fault simulator on Linux (`netdoc-sim`)
 - **numr** - Natural-language text calculator with a vim-style TUI (`numr`) and CLI (`numr-cli`)
 - **todoist-electron** - Todoist desktop app
