@@ -7,6 +7,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **basalt** - TUI for managing Obsidian notes
 - **doggo** - DNS client for humans, with DoH, DoT, DoQ and DNSCrypt support
 - **firecrawl-cli** - CLI and Agent Skill for Firecrawl: scrape, search, and browse from the terminal
+- **flow** - Real-time network bandwidth monitor (not the JavaScript type checker that nixpkgs calls `flow`)
 - **hypermouse** - Custom mouse buttons per program (Linux only; needs its udev rules and `uinput`, see `pkgs/hypermouse/package.nix`)
 - **kitty** - Fast, feature-rich, GPU based terminal emulator
 - **mandible** - TUI manual for any command-line tool: browse its commands, subcommands and flags as a tree
