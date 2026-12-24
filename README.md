@@ -7,6 +7,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **firecrawl-cli** - CLI and Agent Skill for Firecrawl: scrape, search, and browse from the terminal
 - **hypermouse** - Custom mouse buttons per program (Linux only; needs its udev rules and `uinput`, see `pkgs/hypermouse/package.nix`)
 - **kitty** - Fast, feature-rich, GPU based terminal emulator
+- **numr** - Natural-language text calculator with a vim-style TUI (`numr`) and CLI (`numr-cli`)
 - **todoist-electron** - Todoist desktop app
 
 Retired packages are kept in `pkgs/bak/` and are not built.
