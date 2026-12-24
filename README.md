@@ -15,6 +15,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **network-doctor** - TUI that diagnoses network problems in plain English (`netdoc`), plus a network fault simulator on Linux (`netdoc-sim`)
 - **numr** - Natural-language text calculator with a vim-style TUI (`numr`) and CLI (`numr-cli`)
 - **todoist-electron** - Todoist desktop app
+- **unifly** - CLI and TUI for managing UniFi networks
 
 Retired packages are kept in `pkgs/bak/` and are not built.
 
