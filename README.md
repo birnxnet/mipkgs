@@ -16,6 +16,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **numr** - Natural-language text calculator with a vim-style TUI (`numr`) and CLI (`numr-cli`)
 - **todoist-electron** - Todoist desktop app
 - **unifly** - CLI and TUI for managing UniFi networks
+- **usbtree** - Live USB device tree, with activity metrics on Linux
 
 Retired packages are kept in `pkgs/bak/` and are not built.
 
