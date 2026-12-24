@@ -8,6 +8,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **hypermouse** - Custom mouse buttons per program (Linux only; needs its udev rules and `uinput`, see `pkgs/hypermouse/package.nix`)
 - **kitty** - Fast, feature-rich, GPU based terminal emulator
 - **mandible** - TUI manual for any command-line tool: browse its commands, subcommands and flags as a tree
+- **network-doctor** - TUI that diagnoses network problems in plain English (`netdoc`), plus a network fault simulator on Linux (`netdoc-sim`)
 - **numr** - Natural-language text calculator with a vim-style TUI (`numr`) and CLI (`numr-cli`)
 - **todoist-electron** - Todoist desktop app
 
