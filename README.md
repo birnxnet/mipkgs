@@ -10,6 +10,7 @@ A curated collection of Nix packages, built for when the official nixpkgs proces
 - **flow** - Real-time network bandwidth monitor (not the JavaScript type checker that nixpkgs calls `flow`)
 - **hypermouse** - Custom mouse buttons per program (Linux only; needs its udev rules and `uinput`, see `pkgs/hypermouse/package.nix`)
 - **kitty** - Fast, feature-rich, GPU based terminal emulator
+- **lazyrsync** - TUI for rsync with profiles, dry-run preview and live progress
 - **mandible** - TUI manual for any command-line tool: browse its commands, subcommands and flags as a tree
 - **network-doctor** - TUI that diagnoses network problems in plain English (`netdoc`), plus a network fault simulator on Linux (`netdoc-sim`)
 - **numr** - Natural-language text calculator with a vim-style TUI (`numr`) and CLI (`numr-cli`)
