@@ -31,13 +31,13 @@ in
   #   - services.udev.packages and the `uinput` kernel module (NixOS only)
   stdenv.mkDerivation (finalAttrs: {
     pname = "hypermouse";
-    version = "1.2.6";
+    version = "1.2.7";
 
     src = fetchFromGitHub {
       owner = "Dazfasta";
       repo = "hypermouse";
       tag = "v${finalAttrs.version}";
-      hash = "sha256-kGlfQtemqL0g0IrXb7za3StVO7Qyvbm3z/NiWDt4W08=";
+      hash = "sha256-2VxZa9S4O/GRwRYIU4cfb2+7uHb6+coV/ENc8GQOlTM=";
     };
 
     nativeBuildInputs = [
