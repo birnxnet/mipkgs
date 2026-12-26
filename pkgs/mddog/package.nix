@@ -15,16 +15,16 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "mddog";
-  version = "2.0.4";
+  version = "2.1.0";
 
   src = fetchFromGitHub {
     owner = "qu8n";
     repo = "mddog";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-m8p4Pj/On/+b1VoSbO5X9DGL/z3jQRn+4UrbymwxGmE=";
+    hash = "sha256-45iX5WnrCq26U+HjAAXNy9gMV7xXM70t2PBByYZWkFg=";
   };
 
-  cargoHash = "sha256-UzpNFyOys2o+LdkpCkHpHJGfgX/YkxKoNaljhylIcH4=";
+  cargoHash = "sha256-Dn6Mj3m8xO2ANRFGYPYLNO4HlBacESJ9Ak30c8xgkCU=";
 
   nativeBuildInputs = lib.optionals stdenv.hostPlatform.isLinux [makeBinaryWrapper];
 
