@@ -11,16 +11,16 @@
 # Adapted from nixpkgs (pkgs/by-name/nu/numr), tracking upstream releases.
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "numr";
-  version = "0.11.2";
+  version = "0.12.0";
 
   src = fetchFromGitHub {
     owner = "nasedkinpv";
     repo = "numr";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-ZLlXWSdhtVvOzBLMG0lI+miMGMfin4BQIlo0ngwe2x4=";
+    hash = "sha256-ywlzERBIzEMmgyFPxikkFa2KlY057ghw+fIg859mSYU=";
   };
 
-  cargoHash = "sha256-jRrGJSpSV87eXrAGXDmeA2+PCbUOCWWMeZ7NvV2IAc0=";
+  cargoHash = "sha256-6rbGJeXCGrl+CQgHxZha2899ZNt6QGAh+HrA7nL24bI=";
 
   nativeBuildInputs = [pkg-config];
 
