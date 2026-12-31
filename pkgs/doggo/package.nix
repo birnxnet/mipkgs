@@ -11,13 +11,13 @@
 # Adapted from nixpkgs (pkgs/by-name/do/doggo), tracking upstream releases.
 buildGoModule (finalAttrs: {
   pname = "doggo";
-  version = "1.5.0";
+  version = "1.5.1";
 
   src = fetchFromGitHub {
     owner = "mr-karan";
     repo = "doggo";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-Q506BB6kaT8YvXtetYLr0msPx47sgD1GZ2WkLf33Koo=";
+    hash = "sha256-yzMQYMuQ2wescfjaZk0Ft4V0GoYbHxpT/FBZXyRkbPE=";
   };
 
   # Upstream asks for the newest Go patch release, often before nixpkgs has it.
