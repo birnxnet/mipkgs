@@ -12,16 +12,16 @@
 # Adapted from nixpkgs (pkgs/by-name/un/unifly), tracking upstream releases.
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "unifly";
-  version = "0.18.0";
+  version = "0.19.0";
 
   src = fetchFromGitHub {
     owner = "hyperb1iss";
     repo = "unifly";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-HcROQ+a8IJzHPsyx5gXxf/HPhdnZYm9bOc54x19YWs0=";
+    hash = "sha256-bTAzfZxVIk92QfbN8MjvFJ5OdoRR/D5c+zOspCpIaVI=";
   };
 
-  cargoHash = "sha256-4LeJkpU3TzZw1NY24yzWmwwqwkYY1A/BmhGAOiz5/48=";
+  cargoHash = "sha256-VjC49QCMGQxyby4qC7T+J1h9gQDSWTk4V2NDHyyuSaY=";
 
   nativeBuildInputs = [
     llvmPackages.bintools # .cargo/config.toml links with lld
